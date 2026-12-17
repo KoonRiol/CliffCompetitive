@@ -1,0 +1,204 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:custom_data": {
+                "riol_cc": {
+                  "item": {
+                    "_":"cc",
+                    "id": "001.Gravity",
+                    "group": "Wind_bow",
+                    "normal_attack": {
+                      "_": true
+                    }
+                  },
+                  "trigger": {
+                    "right_click": true,
+                    "offhand": true
+                  }
+                }
+              },
+              "minecraft:enchantments": {
+                "riol.assets:left_click": 1
+              },
+              "minecraft:piercing_weapon": {
+                "deals_knockback": false
+              },
+              "item_model": "riol.cc:001.wind_bow/skill2",
+              "minecraft:tooltip_display": {
+                "hidden_components": [
+                  "minecraft:enchantments"
+                ],
+                "split_lines": false
+              },
+              "minecraft:attack_animation": {
+                "type": "none"
+              },
+              "enchantment_glint_override": false,
+              "minecraft:consumable": {
+                "consume_seconds": 10000,
+                "animation": "none"
+              },
+              "minecraft:lore": [
+                [
+                  {
+                    "keybind": "key.attack",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "でテレポート"
+                  }
+                ],
+                [
+                  {
+                    "text": "  視点の先にテレポートすることができる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  スニークしながら発動すると、テレポートまでの時間を延長できる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  テレポートまでの待機時間中に",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "⚔",
+                    "color": "aqua",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "通常攻撃",
+                    "color": "white",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "⚔",
+                    "color": "aqua",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "を撃つと",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  即座にテレポートすることができる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "keybind": "key.use",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "で召喚"
+                  }
+                ],
+                [
+                  {
+                    "text": "  視点の先にブラックホールを召喚し",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  2秒後、自分をブラックホールに向かって引き寄せる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ]
+              ],
+              "minecraft:item_name": {
+                "text": "グラビティ",
+                "color": "#3eff95",
+                "shadow_color": 14905970,
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              "minecraft:attack_range": {
+                "min_reach": 64,
+                "max_reach": 64,
+                "min_creative_reach": 64,
+                "max_creative_reach": 64,
+                "hitbox_margin": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

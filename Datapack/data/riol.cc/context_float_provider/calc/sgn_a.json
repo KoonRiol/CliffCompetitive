@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:number_dispatcher",
+  "cases": [
+    {
+      "condition": {
+        "type": "minecraft:float_value_check",
+        "value": {
+          "type": "minecraft:storage",
+          "storage": "riol_api:",
+          "path": "Calc.A"
+        },
+        "test": 0
+      },
+      "value": 0
+    },
+    {
+      "condition": {
+        "type": "minecraft:float_value_check",
+        "value": {
+          "type": "minecraft:storage",
+          "storage": "riol_api:",
+          "path": "Calc.A"
+        },
+        "test": {"min": 0}
+      },
+      "value": 1
+    }
+  ],
+  "default": -1
+}

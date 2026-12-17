@@ -1,0 +1,14 @@
+{
+    "providers": [
+        {
+            "type": "ttf",
+            "file": "minecraft:ui/unifont-15.0.01.ttf",
+            "size": 8,
+            "oversample": 4,
+            "shift": [
+                0,
+                8.5
+            ]
+        }
+    ]
+}    

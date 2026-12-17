@@ -1,0 +1,1 @@
+particle minecraft:dust{color:[0.5,0.5,0.5],scale:0.8} ^ ^ ^ 0 0 0 0 1 force

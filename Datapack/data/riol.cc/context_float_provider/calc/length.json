@@ -1,0 +1,47 @@
+{
+    "type": "minecraft:round",
+    "input": {
+        "type": "minecraft:length",
+        "inputs": [
+            {
+                "type": "minecraft:sub",
+                "left": {
+                    "type": "minecraft:storage",
+                    "storage": "riol_api:",
+                    "path": "Calc.target[0]"
+                },
+                "right": {
+                    "type": "minecraft:storage",
+                    "storage": "riol_api:",
+                    "path": "Calc.pos[0]"
+                }
+            },
+            {
+                "type": "minecraft:sub",
+                "left": {
+                    "type": "minecraft:storage",
+                    "storage": "riol_api:",
+                    "path": "Calc.target[1]"
+                },
+                "right": {
+                    "type": "minecraft:storage",
+                    "storage": "riol_api:",
+                    "path": "Calc.pos[1]"
+                }
+            },
+            {
+                "type": "minecraft:sub",
+                "left": {
+                    "type": "minecraft:storage",
+                    "storage": "riol_api:",
+                    "path": "Calc.target[2]"
+                },
+                "right": {
+                    "type": "minecraft:storage",
+                    "storage": "riol_api:",
+                    "path": "Calc.pos[2]"
+                }
+            }
+        ]
+    }
+}

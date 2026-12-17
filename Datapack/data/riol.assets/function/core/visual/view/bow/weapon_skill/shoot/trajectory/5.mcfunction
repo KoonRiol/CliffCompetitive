@@ -1,0 +1,1 @@
+particle minecraft:dust_color_transition{scale:1,from_color:[0,1,0],to_color:[1,1,1]} ^ ^ ^ 0 0 0 1 1 force

@@ -1,0 +1,40 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/normal_attack/none.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "0"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/weapon_skill/none.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "1"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/none.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "2"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill2/none.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "3"
+            ]
+        }
+    ]
+}    

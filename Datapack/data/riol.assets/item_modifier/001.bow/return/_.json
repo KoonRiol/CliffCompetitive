@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:consumable": {
+      "consume_seconds": 10000,
+      "animation": "bow",
+      "has_consume_particles": false,
+      "sound":"item.spyglass.stop_using"
+    }
+  }
+}

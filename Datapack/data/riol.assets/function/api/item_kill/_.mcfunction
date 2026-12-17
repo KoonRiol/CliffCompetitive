@@ -1,0 +1,1 @@
+execute as @e[type=item,predicate=riol.assets:weapon/item] run kill @s

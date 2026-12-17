@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:slots": {
+      "container.0": {
+        "items": "minecraft:saddle",
+        "predicates": {
+          "minecraft:custom_data": {
+            "explode": true
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+    "type": "minecraft:mul",
+    "inputs": [
+        {
+            "type": "minecraft:max",
+            "inputs": [
+                {
+                    "type": "div",
+                    "left": {
+                        "type": "minecraft:sub",
+                        "left": {
+                            "type": "minecraft:storage",
+                            "storage": "riol_api:",
+                            "path": "Calc.range"
+                        },
+                        "right": {
+                            "type": "minecraft:storage",
+                            "storage": "riol_api:",
+                            "path": "Calc.A"
+                        }
+                    },
+                    "right": {
+                        "type": "minecraft:storage",
+                        "storage": "riol_api:",
+                        "path": "Calc.range"
+                    }
+                },
+                {
+                    "type": "minecraft:constant",
+                    "value": 0
+                }
+            ]
+        },
+        {
+            "type": "minecraft:storage",
+            "storage": "riol_api:",
+            "path": "Calc.power"
+        }
+    ]
+}

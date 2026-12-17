@@ -1,0 +1,253 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:custom_data": {
+                "riol_cc": {
+                  "item": {
+                    "_":"cc",
+                    "id": "001.Wind_bow",
+                    "group": "Wind_bow",
+                    "normal_attack": {
+                      "_": true
+                    }
+                  },
+                  "trigger": {
+                    "right_click": true,
+                    "offhand": true
+                  }
+                }
+              },
+              "minecraft:enchantments": {
+                "riol.assets:left_click": 1
+              },
+              "minecraft:piercing_weapon": {
+                "deals_knockback": false
+              },
+              "minecraft:tooltip_display": {
+                "hidden_components": [
+                  "minecraft:enchantments"
+                ],
+                "split_lines": false
+              },
+              "minecraft:attack_animation": {
+                "type": "whack"
+              },
+              "minecraft:consumable": {
+                "consume_seconds": 10000,
+                "animation": "bow"
+              },
+              "minecraft:lore": [
+                [
+                  {
+                    "text": "天賦(常時発動)",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  間接攻撃が敵に命中したとき、",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "必殺技ポイント+12",
+                    "color": "aqua"
+                  }
+                ],
+                [
+                  {
+                    "text": "  敵を倒したとき、体力を少し",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "回復",
+                    "color": "green"
+                  },
+                  {
+                    "text": "し短時間",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "無敵",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "になり、一定時間",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "ダメージを軽減",
+                    "color": "aqua"
+                  },
+                  {
+                    "text": "する。",
+                    "color": "gray"
+                  }
+                ],
+                [
+                  {
+                    "keybind": "key.attack",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "で通常攻撃"
+                  }
+                ],
+                [
+                  {
+                    "text": "  発動すると矢を放ち、命中した敵の",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "被ダメージ+50%",
+                    "color": "dark_purple"
+                  }
+                ],
+                [
+                  {
+                    "keybind": "key.use",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "で武器スキル"
+                  }
+                ],
+                [
+                  {
+                    "text": "  長押しでチャージができる。チャージ段階に応じてダメージが上昇する。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  最大までチャージすると通常攻撃で付与するデバフを付与できる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  強化時：即座に最大チャージになる。",
+                    "color": "gold",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "keybind": "key.swapOffhand",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "で必殺技(必要必殺技ポイント360)"
+                  }
+                ],
+                [
+                  {
+                    "text": "  武器を強化し、",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "追加で与えたダメージ分のダメージ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "を与える。",
+                    "color": "gray"
+                  }
+                ],
+                [
+                  {
+                    "text": "  必殺技発動中にもう一度発動すると、望遠鏡モードと弓モードを切り替えられる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ]
+              ],
+              "minecraft:item_name": {
+                "text": "旋弓",
+                "color": "#3eff95",
+                "shadow_color": 14905970,
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              "minecraft:attack_range": {
+                "min_reach": 64,
+                "max_reach": 64,
+                "min_creative_reach": 64,
+                "max_creative_reach": 64,
+                "hitbox_margin": 0.0
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:slots": {
+      "container.0": {
+        "predicates": {
+          "minecraft:custom_data": {
+            "riol_cc": {
+              "item": {
+                "_": "cc"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

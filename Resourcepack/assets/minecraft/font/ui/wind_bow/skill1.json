@@ -1,0 +1,3808 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1000.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1000"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1001.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1001"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1002.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1002"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1003.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1003"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1004.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1004"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1005.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1005"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1006.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1006"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1007.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1007"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1008.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1008"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1009.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1009"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1010.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1010"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1011.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1011"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1012.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1012"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1013.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1013"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1014.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1014"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1015.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1015"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1016.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1016"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1017.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1017"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1018.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1018"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1019.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1019"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1020.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1020"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1021.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1021"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1022.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1022"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1023.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1023"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1024.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1024"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1025.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1025"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1026.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1026"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1027.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1027"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1028.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1028"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1029.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1029"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1030.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1030"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1031.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1031"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1032.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1032"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1033.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1033"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1034.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1034"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1035.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1035"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1036.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1036"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1037.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1037"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1038.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1038"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1039.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1039"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1040.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1040"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1041.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1041"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1042.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1042"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1043.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1043"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1044.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1044"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1045.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1045"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1046.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1046"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1047.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1047"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1048.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1048"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1049.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1049"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1050.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1050"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1051.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1051"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1052.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1052"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1053.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1053"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1054.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1054"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1055.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1055"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1056.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1056"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1057.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1057"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1058.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1058"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1059.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1059"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1060.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1060"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1061.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1061"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1062.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1062"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1063.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1063"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1064.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1064"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1065.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1065"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1066.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1066"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1067.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1067"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1068.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1068"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1069.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1069"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1070.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1070"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1071.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1071"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1072.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1072"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1073.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1073"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1074.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1074"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1075.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1075"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1076.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1076"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1077.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1077"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1078.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1078"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1079.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1079"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1080.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1080"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1081.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1081"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1082.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1082"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1083.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1083"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1084.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1084"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1085.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1085"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1086.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1086"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1087.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1087"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1088.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1088"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1089.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1089"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1090.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1090"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1091.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1091"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1092.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1092"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1093.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1093"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1094.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1094"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1095.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1095"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1096.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1096"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1097.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1097"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1098.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1098"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1099.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1099"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/1100.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u1100"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2000.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2000"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2001.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2001"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2002.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2002"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2003.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2003"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2004.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2004"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2005.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2005"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2006.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2006"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2007.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2007"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2008.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2008"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2009.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2009"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2010.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2010"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2011.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2011"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2012.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2012"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2013.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2013"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2014.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2014"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2015.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2015"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2016.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2016"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2017.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2017"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2018.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2018"
+            ]
+        },        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2019.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2019"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2020.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2020"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2021.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2021"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2022.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2022"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2023.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2023"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2024.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2024"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2025.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2025"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2026.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2026"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2027.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2027"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2028.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2028"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2029.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2029"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2030.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2030"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2031.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2031"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2032.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2032"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2033.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2033"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2034.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2034"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2035.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2035"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2036.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2036"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2037.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2037"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2038.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2038"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2039.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2039"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2040.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2040"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2041.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2041"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2042.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2042"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2043.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2043"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2044.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2044"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2045.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2045"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2046.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2046"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2047.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2047"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2048.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2048"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2049.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2049"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2050.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2050"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2051.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2051"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2052.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2052"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2053.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2053"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2054.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2054"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2055.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2055"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2056.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2056"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2057.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2057"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2058.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2058"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2059.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2059"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2060.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2060"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2061.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2061"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2062.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2062"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2063.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2063"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2064.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2064"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2065.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2065"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2066.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2066"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2067.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2067"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2068.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2068"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2069.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2069"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2070.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2070"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2071.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2071"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2072.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2072"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2073.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2073"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2074.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2074"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2075.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2075"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2076.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2076"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2077.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2077"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2078.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2078"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2079.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2079"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2080.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2080"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2081.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2081"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2082.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2082"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2083.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2083"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2084.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2084"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2085.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2085"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2086.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2086"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2087.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2087"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2088.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2088"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2089.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2089"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2090.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2090"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2091.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2091"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2092.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2092"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2093.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2093"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2094.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2094"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2095.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2095"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2096.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2096"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2097.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2097"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2098.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2098"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2099.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2099"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/generic/2100.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u2100"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3001.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3001"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3002.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3002"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3003.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3003"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3004.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3004"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3005.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3005"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3006.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3006"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3007.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3007"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3008.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3008"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3009.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3009"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3010.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3010"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3011.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3011"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3012.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3012"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3013.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3013"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3014.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3014"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3015.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3015"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3016.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3016"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3017.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3017"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3018.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3018"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3019.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3019"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3020.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3020"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3021.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3021"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3022.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3022"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3023.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3023"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3024.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3024"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3025.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3025"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3026.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3026"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3027.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3027"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3028.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3028"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3029.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3029"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3030.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3030"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3031.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3031"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3032.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3032"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3033.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3033"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3034.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3034"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3035.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3035"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3036.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3036"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3037.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3037"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3038.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3038"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3039.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3039"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3040.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3040"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3041.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3041"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3042.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3042"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3043.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3043"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3044.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3044"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3045.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3045"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3046.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3046"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3047.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3047"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3048.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3048"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3049.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3049"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3050.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3050"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3051.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3051"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3052.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3052"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3053.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3053"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3054.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3054"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3055.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3055"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3056.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3056"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3057.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3057"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3058.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3058"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3059.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3059"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3060.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3060"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3061.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3061"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3062.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3062"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3063.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3063"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3064.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3064"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3065.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3065"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3066.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3066"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3067.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3067"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3068.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3068"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3069.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3069"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3070.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3070"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3071.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3071"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3072.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3072"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3073.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3073"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3074.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3074"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3075.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3075"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3076.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3076"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3077.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3077"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3078.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3078"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3079.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3079"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3080.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3080"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3081.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3081"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3082.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3082"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3083.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3083"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3084.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3084"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3085.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3085"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3086.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3086"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3087.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3087"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3088.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3088"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3089.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3089"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3090.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3090"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3091.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3091"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3092.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3092"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3093.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3093"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3094.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3094"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3095.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3095"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3096.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3096"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3097.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3097"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3098.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3098"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3099.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3099"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3100.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3100"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3101.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3101"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3102.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3102"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3103.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3103"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3104.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3104"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3105.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3105"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3106.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3106"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3107.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3107"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3108.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3108"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3109.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3109"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3110.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3110"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3111.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3111"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3112.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3112"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3113.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3113"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3114.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3114"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3115.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3115"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3116.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3116"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3117.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3117"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3118.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3118"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3119.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3119"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3120.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3120"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3121.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3121"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3122.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3122"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3123.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3123"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/3124.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u3124"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4001.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4001"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4002.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4002"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4003.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4003"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4004.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4004"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4005.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4005"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4006.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4006"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4007.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4007"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4008.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4008"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4009.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4009"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4010.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4010"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4011.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4011"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4012.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4012"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4013.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4013"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4014.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4014"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4015.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4015"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4016.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4016"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4017.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4017"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4018.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4018"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4019.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4019"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4020.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4020"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4021.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4021"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4022.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4022"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4023.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4023"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4024.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4024"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4025.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4025"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4026.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4026"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4027.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4027"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4028.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4028"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4029.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4029"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4030.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4030"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4031.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4031"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4032.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4032"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4033.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4033"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4034.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4034"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4035.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4035"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4036.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4036"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4037.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4037"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4038.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4038"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4039.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4039"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4040.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4040"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4041.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4041"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4042.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4042"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4043.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4043"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4044.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4044"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4045.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4045"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4046.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4046"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4047.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4047"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4048.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4048"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4049.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4049"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4050.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4050"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4051.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4051"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4052.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4052"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4053.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4053"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4054.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4054"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4055.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4055"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4056.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4056"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4057.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4057"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4058.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4058"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4059.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4059"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4060.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4060"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4061.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4061"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4062.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4062"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4063.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4063"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4064.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4064"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4065.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4065"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4066.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4066"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4067.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4067"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4068.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4068"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4069.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4069"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4070.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4070"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4071.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4071"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4072.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4072"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4073.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4073"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4074.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4074"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4075.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4075"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4076.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4076"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4077.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4077"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4078.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4078"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4079.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4079"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4080.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4080"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4081.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4081"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4082.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4082"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4083.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4083"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4084.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4084"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4085.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4085"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4086.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4086"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4087.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4087"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4088.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4088"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4089.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4089"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4090.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4090"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4091.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4091"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4092.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4092"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4093.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4093"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4094.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4094"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4095.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4095"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4096.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4096"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4097.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4097"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/wind_bow/skill1/4098.png",
+            "ascent": -23,
+            "height": 50,
+            "chars": [
+                "\u4098"
+            ]
+        }
+    ]
+}

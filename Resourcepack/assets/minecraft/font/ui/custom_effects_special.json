@@ -1,0 +1,31 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/custom_effects/invincible.png",
+            "ascent": 0,
+            "height": 12,
+            "chars": [
+                "\u1001"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/custom_effects/weapon/bow/whirlwind.png",
+            "ascent": 0,
+            "height": 12,
+            "chars": [
+                "\u1002"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/custom_effects/weapon/spear/fluctuation.png",
+            "ascent": 0,
+            "height": 12,
+            "chars": [
+                "\u1003"
+            ]
+        }
+    ]
+}    

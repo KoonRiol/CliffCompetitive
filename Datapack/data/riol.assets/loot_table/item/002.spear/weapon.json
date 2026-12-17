@@ -1,0 +1,237 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:lapis_lazuli",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:custom_data": {
+                "riol_cc": {
+                  "item": {
+                    "_":"cc",
+                    "id": "002.Water_spear",
+                    "group": "Water_spear",
+                    "normal_attack": {
+                      "_": true
+                    }
+                  },
+                  "trigger": {
+                    "right_click": true,
+                    "offhand": true
+                  }
+                }
+              },
+              "minecraft:enchantments": {
+                "riol.assets:left_click": 1
+              },
+              "minecraft:piercing_weapon": {
+                "deals_knockback": false
+              },
+              "minecraft:tooltip_display": {
+                "hidden_components": [
+                  "minecraft:enchantments"
+                ],
+                "split_lines": false
+              },
+              "minecraft:attack_animation": {
+                "type": "whack"
+              },
+              "minecraft:consumable": {
+                "consume_seconds": 10000,
+                "animation": "spear"
+              },
+              "minecraft:lore": [
+                [
+                  {
+                    "text": "天賦(常時発動)",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  スキル攻撃が敵に命中したとき、",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "必殺技ポイント+12",
+                    "color": "aqua"
+                  },
+                  {
+                    "text": " 揺らぎ",
+                    "color": "aqua"
+                  },
+                  {
+                    "text": "を1層獲得する。",
+                    "color": "gray"
+                  }
+                ],
+                [
+                  {
+                    "text": "  揺らぎ：1層につき",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "ダメージ軽減+5%",
+                    "color": "aqua"
+                  },
+                  {
+                    "text": " 攻撃力+10%",
+                    "color": "gray"
+                  },
+                  {
+                    "text": " 通常攻撃と武器スキルの攻撃速度+5%",
+                    "color": "#2c6fff"
+                  }
+                ],
+                [
+                  {
+                    "keybind": "key.attack",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "で通常攻撃"
+                  }
+                ],
+                [
+                  {
+                    "text": "  発動すると前方向に攻撃を行い、少量のダメージを与える",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "keybind": "key.use",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "で武器スキル"
+                  }
+                ],
+                [
+                  {
+                    "text": "  前方向にダメージを与え、空中に打ち上げる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  打ち上げられた相手は、一定時間重力が低下する。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  強化時：基礎ダメージが上昇し、自身の揺らぎの層数に応じて追加のダメージを与える。",
+                    "color": "gold",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "keybind": "key.swapOffhand",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "で必殺技(必要必殺技ポイント220)"
+                  }
+                ],
+                [
+                  {
+                    "text": "  武器スキル、潜水、間欠泉を強化する",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  継続時間30秒",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ]
+              ],
+              "minecraft:item_name": {
+                "text": "鮫蒼",
+                "color": "#3ea8ff",
+                "shadow_color": 14905970,
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              "minecraft:attack_range": {
+                "min_reach": 64,
+                "max_reach": 64,
+                "min_creative_reach": 64,
+                "max_creative_reach": 64,
+                "hitbox_margin": 0.0
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

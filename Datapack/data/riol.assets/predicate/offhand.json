@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:slots": {
+      "weapon.offhand": {
+        "predicates": {
+          "minecraft:custom_data": {
+            "riol_cc": {
+              "trigger": {
+                "offhand": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

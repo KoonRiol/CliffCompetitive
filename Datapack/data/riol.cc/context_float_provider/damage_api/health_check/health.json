@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:max",
+    "inputs": [
+        {
+            "type": "minecraft:constant",
+            "value": 0
+        },
+        {
+            "type": "minecraft:sub",
+            "left": {
+                "type": "minecraft:storage",
+                "storage": "riol_api:",
+                "path": "Calc.A"
+            },
+            "right": {
+                "type": "minecraft:storage",
+                "storage": "oh_my_dat:",
+                "path": "_[-4][-4][-4][-4][-4][-4][-4][-4].Cache.NBT.AbsorptionAmount"
+            }
+        }
+    ]
+}
