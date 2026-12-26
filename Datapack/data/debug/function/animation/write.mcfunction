@@ -1,0 +1,1 @@
+$item modify entity @s weapon.mainhand {type:"set_components",components:{custom_model_data:{floats:[$(ID)]}}}

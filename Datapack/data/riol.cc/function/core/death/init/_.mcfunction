@@ -9,12 +9,14 @@
    # 死亡時にリセットが必要なステータスをリセット。
    execute if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{deathReset:1b}] run data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffectsCache.takenDamage.needAttacker.requirementReset set value 1b
    execute if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{deathReset:1b}] run data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffectsCache.takenDamage.noAttacker.requirementReset set value 1b
+   function riol.assets:core/custom_effect/reset
    data remove storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{deathReset:1b}]
 
    # 召喚物を削除
    execute store result storage riol_api: Tmp.ID int 1 run scoreboard players get @s OhMyDatID
    execute as @e[tag=riol.cc.projectile] run function riol.cc:core/owner_check/check_projectile with storage riol_api: Tmp
    execute as @e[tag=riol.cc.summon_entity] run function riol.cc:core/owner_check/check_summon_entity with storage riol_api: Tmp
+   execute as @e[tag=riol.cc.check_entity] on passengers run kill @s
    kill @e[tag=riol.cc.check_entity]
    data remove storage riol_api: Tmp
 

@@ -6,7 +6,7 @@
 
 ### UIに表示
 
-data modify storage riol_api: ui._ append value {"font":"default","translate":"space.-169"}
+data modify storage riol_api: ui._ append value {"font":"default","translate":"space.-171"}
 
 data modify storage riol_api: ui.normal_attack set value [{"text":"\u1000","font":"ui/wind_bow/normal_attack",shadow_color:0}]
 data modify storage riol_api: ui.weapon_skill set value [{"text":"\u1000","font":"ui/wind_bow/weapon_skill",shadow_color:0}]
@@ -27,8 +27,8 @@ data modify storage riol_api: Tmp.ui.ultimate_style set value 4001i
 
 execute if entity @s[tag=inSkill.normal_attack] run data modify storage riol_api: ui.normal_attack append value [{"font":"default","translate":"space.-51"},{"text":"\u4001","font":"ui/wind_bow/normal_attack",shadow_color:0}]
 execute if entity @s[tag=inSkill.weapon_skill] run data modify storage riol_api: ui.weapon_skill append value [{"font":"default","translate":"space.-51"},{"text":"\u4001","font":"ui/wind_bow/weapon_skill",shadow_color:0}]
-execute if entity @s[tag=inSkill.ultimate] run data modify storage riol_api: ui.ultimate append value [{"font":"default","translate":"space.-100"},{"font":"default","translate":"space.-1/5"},{"text":"\u4001","font":"ui/wind_bow/ultimate",shadow_color:0}]
-execute if entity @s[tag=!inSkill.ultimate,tag=inCooldown.ultimate] run data modify storage riol_api: ui.ultimate append value [{"font":"default","translate":"space.-100"},{"font":"default","translate":"space.-1/5"},{"text":"\u4001","font":"ui/wind_bow/ultimate",shadow_color:0}]
+execute if entity @s[tag=inSkill.ultimate] run data modify storage riol_api: ui.ultimate append value [{"font":"default","translate":"space.-100"},{"text":"\u4001","font":"ui/wind_bow/ultimate",shadow_color:0}]
+execute if entity @s[tag=!inSkill.ultimate,tag=inCooldown.ultimate] run data modify storage riol_api: ui.ultimate append value [{"font":"default","translate":"space.-100"},{"text":"\u4001","font":"ui/wind_bow/ultimate",shadow_color:0}]
 execute if entity @s[tag=inSkill.skill1] run data modify storage riol_api: ui.skill1 append value [{"font":"default","translate":"space.-51"},{"text":"\u4001","font":"ui/wind_bow/skill1",shadow_color:0}]
 execute if entity @s[tag=inSkill.skill2] run data modify storage riol_api: ui.skill2 append value [{"font":"default","translate":"space.-51"},{"text":"\u4001","font":"ui/wind_bow/skill2",shadow_color:0}]
 

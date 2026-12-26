@@ -7,7 +7,7 @@
 ### 初期起動の処理。
 
 # バージョンを記録
-data merge storage riol_api: {version:"v1.0.0"}
+data merge storage riol_api: {version:"v2.0.0"}
 
 # デバッグ用設定を記録
 data modify storage riol_api: _Debug.Tick set value 1b
@@ -19,6 +19,7 @@ gamerule natural_health_regeneration true
 scoreboard objectives add Temporary dummy "一時スコア"
 scoreboard objectives add _Database dummy "データベースに使われる"
 scoreboard objectives add SkillTick dummy "スキルなどに使用する汎用Tick(召喚物の経過Tickや発射物のTickにも使用される)"
+scoreboard objectives add SkillTick2 dummy "スキルなどに使用する汎用Tick2(2つ目が必要なスキル用)"
 scoreboard objectives add AttackSpeed dummy "スキルなどに使用する汎用攻撃速度(召喚物の攻撃速度に使用される)"
 
 scoreboard objectives add NormalAttackCD dummy "通常攻撃のクールタイム"
@@ -46,8 +47,15 @@ scoreboard objectives add Skill1CD_mtick dummy "スキル1のクールタイム�
 scoreboard objectives add Skill2CD_mtick dummy "スキル2のクールタイムミリティック"
 scoreboard objectives add UltimateCD_mtick dummy "必殺技のクールタイムミリティック"
 
+scoreboard objectives add NormalAttackDuration_mtick dummy "通常攻撃の継続時間ミリティック"
+scoreboard objectives add WeaponSkillDuration_mtick dummy "武器スキルの継続時間ミリティック"
+scoreboard objectives add Skill1Duration_mtick dummy "スキル1の継続時間ミリティック"
+scoreboard objectives add Skill2Duration_mtick dummy "スキル2の継続時間ミリティック"
+scoreboard objectives add UltimateDuration_mtick dummy "必殺技の継続時間ミリティック"
+
 scoreboard objectives add DisplayKill dummy "ディスプレイをキルするためのタイマー"
 scoreboard objectives add DeathTrigger deathCount "ゲーム内ダメージ以外での死亡を検知するために使う"
+scoreboard objectives add JumpTrigger minecraft.custom:minecraft.jump "ジャンプを検知するために使う"
 scoreboard objectives add DamageTaken minecraft.custom:minecraft.damage_taken "vanillaダメージの検知"
 scoreboard objectives add DamageAbsorbed minecraft.custom:minecraft.damage_absorbed "vanillaダメージの検知その2"
 scoreboard objectives add KDScore dummy "スコア"
@@ -59,6 +67,7 @@ scoreboard players set $10 Temporary 10
 scoreboard players set $20 Temporary 20
 scoreboard players set $25 Temporary 25
 scoreboard players set $100 Temporary 100
+scoreboard players set $1000 Temporary 1000
 scoreboard players set $2000 Temporary 2000
 scoreboard players set $10000 Temporary 10000
 scoreboard players set $20000 Temporary 20000

@@ -12,7 +12,7 @@
               "minecraft:custom_data": {
                 "riol_cc": {
                   "item": {
-                    "_":"cc",
+                    "_": "cc",
                     "id": "002.Water_spear",
                     "group": "Water_spear",
                     "normal_attack": {
@@ -38,12 +38,13 @@
                 "split_lines": false
               },
               "minecraft:attack_animation": {
-                "type": "whack"
+                "type":"whack"
               },
               "minecraft:consumable": {
                 "consume_seconds": 10000,
                 "animation": "spear"
               },
+              "item_model": "riol.cc:002.water_spear/weapon/idle",
               "minecraft:lore": [
                 [
                   {
@@ -65,17 +66,20 @@
                     "underlined": false,
                     "strikethrough": false,
                     "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  必殺技ポイント+12",
+                    "color": "aqua",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
                   },
                   {
-                    "text": "必殺技ポイント+12",
-                    "color": "aqua"
-                  },
-                  {
-                    "text": " 揺らぎ",
-                    "color": "aqua"
-                  },
-                  {
-                    "text": "を1層獲得する。",
+                    "text": " 揺らぎを1層獲得する。",
                     "color": "gray"
                   }
                 ],
@@ -104,6 +108,17 @@
                 ],
                 [
                   {
+                    "text": "  強化時：一定層追加で揺らぎを貯められるようになる。",
+                    "color": "gold",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
                     "keybind": "key.attack",
                     "color": "gray",
                     "bold": false,
@@ -120,6 +135,28 @@
                   {
                     "text": "  発動すると前方向に攻撃を行い、少量のダメージを与える",
                     "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  このダメージはスキルダメージとみなされる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  強化時：攻撃命中時、自身の体力を回復する。",
+                    "color": "gold",
                     "bold": false,
                     "italic": false,
                     "underlined": false,
@@ -165,8 +202,30 @@
                 ],
                 [
                   {
-                    "text": "  強化時：基礎ダメージが上昇し、自身の揺らぎの層数に応じて追加のダメージを与える。",
+                    "text": "  強化時：基礎ダメージが上昇し、揺らぎの合計獲得層数に応じて与えるダメージが増加する。",
                     "color": "gold",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  また、揺らぎを追加で1層獲得し、水異常を付与する。",
+                    "color": "gold",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  水異常：回復が阻害され、とってもお腹が空く！",
+                    "color": "blue",
                     "bold": false,
                     "italic": false,
                     "underlined": false,
@@ -190,7 +249,7 @@
                 ],
                 [
                   {
-                    "text": "  武器スキル、潜水、間欠泉を強化する",
+                    "text": "  すべてのスキルを強化する",
                     "color": "gray",
                     "bold": false,
                     "italic": false,

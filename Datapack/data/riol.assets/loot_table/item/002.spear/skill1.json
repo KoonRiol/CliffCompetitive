@@ -1,0 +1,176 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:custom_data": {
+                "riol_cc": {
+                  "item": {
+                    "_": "cc",
+                    "id": "002.AnywhereSwim",
+                    "group": "Water_Spear",
+                    "normal_attack": {
+                      "_": true
+                    }
+                  },
+                  "trigger": {
+                    "right_click": true,
+                    "offhand": true
+                  }
+                }
+              },
+              "minecraft:enchantments": {
+                "riol.assets:left_click": 1
+              },
+              "minecraft:piercing_weapon": {
+                "deals_knockback": false
+              },
+              "item_model": "riol.cc:002.water_spear/skill1",
+              "minecraft:tooltip_display": {
+                "hidden_components": [
+                  "minecraft:enchantments"
+                ],
+                "split_lines": false
+              },
+              "minecraft:attack_animation": {
+                "type": "none"
+              },
+              "enchantment_glint_override": false,
+              "minecraft:consumable": {
+                "consume_seconds": 10000,
+                "animation": "none"
+              },
+              "minecraft:lore": [
+                [
+                  {
+                    "keybind": "key.use",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "で発動"
+                  }
+                ],
+                [
+                  {
+                    "text": "  一定時間自身の",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "移動速度",
+                    "color": "aqua"
+                  },
+                  {
+                    "text": "、防御力がかなり上昇し、",
+                    "color": "gray"
+                  }
+                ],
+                [
+                  {
+                    "text": "  徐々に必殺技のチャージが溜まる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  強化時：ジャンプをすることで突撃ダメージを与えることができる。",
+                    "color": "gold",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  この時、一定ダメージを受け止める追加HPを獲得する。",
+                    "color": "gold",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  揺らぎを1層消費し、この強化スキルで揺らぎを獲得することはできない。",
+                    "color": "red",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "keybind": "key.use",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "で発動中の潜水を解除し、周囲に突撃ダメージを与える。"
+                  }
+                ],
+                [
+                  {
+                    "text": "  揺らぎを3層消費する。",
+                    "color": "red",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ]
+              ],
+              "minecraft:item_name": {
+                "text": "潜水",
+                "color": "#3ea8ff",
+                "shadow_color": 14905970,
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              "minecraft:attack_range": {
+                "min_reach": 64,
+                "max_reach": 64,
+                "min_creative_reach": 64,
+                "max_creative_reach": 64,
+                "hitbox_margin": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

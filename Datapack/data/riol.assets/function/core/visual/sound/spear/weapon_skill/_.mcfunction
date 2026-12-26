@@ -1,0 +1,1 @@
+playsound minecraft:entity.player.swim master @a ~ ~ ~ 1 0.5 0

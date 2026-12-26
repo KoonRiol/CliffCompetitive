@@ -7,5 +7,5 @@
 ### UIに表示
 
 data modify storage riol_api: ui.custom_effects append value [{"text":"\u1006",font:"ui/custom_effects",shadow_color:0}]
-data modify storage riol_api: ui.custom_effects_first append value [{"font":"default","translate":"space.-75"}]
-data modify storage riol_api: ui.custom_effects_last append value [{"font":"default","translate":"space.-76"}]
+data modify storage riol_api: ui.custom_effects_first append value [{"font":"default","translate":"space.-38"}]
+data modify storage riol_api: ui.custom_effects_last append value [{"font":"default","translate":"space.-38"}]

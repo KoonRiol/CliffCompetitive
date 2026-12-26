@@ -14,7 +14,7 @@
     tag @s add inCooldown.skill2
     scoreboard players set @s Skill2CD 100
     data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.Skill2Data.CD set value 100
-    execute if predicate riol.assets:weapon/001.bow/player/mainhand/gravity run item modify entity @s weapon.mainhand riol.assets:001.bow/is_cooldown
+    execute if predicate riol.assets:weapon/001.bow/player/mainhand/gravity run item modify entity @s weapon.mainhand riol.assets:is_cooldown
 
     # 召喚
     scoreboard players set $Distance Temporary 200

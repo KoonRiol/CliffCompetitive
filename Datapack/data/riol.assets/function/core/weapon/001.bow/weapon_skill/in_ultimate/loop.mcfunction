@@ -7,7 +7,7 @@
 #   function riol.assets:core/weapon/001.bow/weapon_skill/in_ultimate/loop
 
     # 攻撃判定を追加+ダメージ+デバフ
-    execute if function riol.assets:core/weapon/001.bow/weapon_skill/in_ultimate/check as @e[tag=riol.cc.target,tag=!riol.cc.attacked] run function riol.assets:core/weapon/001.bow/weapon_skill/in_ultimate/hit
+    execute if function riol.assets:core/weapon/001.bow/weapon_skill/in_ultimate/check as @e[type=!#riol.cc:non_living,tag=riol.cc.target,tag=!riol.cc.attacked] run function riol.assets:core/weapon/001.bow/weapon_skill/in_ultimate/hit
 
     execute if score $Distance Temporary matches 10.. run particle minecraft:dust_color_transition{scale:1.5,from_color:[0,1,0],to_color:[1,1,1]} ^ ^ ^ 0 0 0 1 1 force
     execute if score $Distance Temporary matches 10.. run scoreboard players set $Distance Temporary 0

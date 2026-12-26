@@ -12,7 +12,7 @@
     function riol.assets:core/visual/view/bow/skill2/teleport
 
     # TP位置に行ったらやめる
-    execute if entity @e[tag=riol.cc.teleport_point,limit=1,distance=..1] run \
+    execute if entity @e[type=marker,tag=riol.cc.teleport_point,limit=1,distance=..1] run \
     return 0
     # またはなんか変なこと起きた時のために130m超えたらやめる
     scoreboard players add $riol.cc.return_block Temporary 1

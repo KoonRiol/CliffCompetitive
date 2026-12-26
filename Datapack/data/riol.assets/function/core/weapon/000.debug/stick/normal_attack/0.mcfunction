@@ -22,7 +22,7 @@
 
     # 攻撃を実行！
     execute anchored eyes positioned ^ ^ ^2 run tag @e[type=!#riol.cc:non_living,tag=!riol.cc.attacker,distance=..3,tag=!riol.cc.protect] add riol.cc.target
-    execute as @e[tag=riol.cc.target] at @s run function riol.cc:core/damage/_
+    execute as @e[type=!#riol.cc:non_living,tag=riol.cc.target] at @s run function riol.cc:core/damage/_
     data remove storage riol_api: DamageAPI
 
     # スコアとカスタムデータを設定
@@ -31,4 +31,4 @@
 
     # リセット
     tag @s[tag=riol.cc.attacker] remove riol.cc.attacker
-    tag @e[tag=riol.cc.target] remove riol.cc.target
+    tag @e[type=!#riol.cc:non_living,tag=riol.cc.target] remove riol.cc.target

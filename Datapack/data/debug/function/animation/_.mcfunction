@@ -1,0 +1,3 @@
+execute if items entity @s weapon.mainhand *[custom_data~{test:2i}] store result storage riol_api: Tmp.Debug.ID int 1 run scoreboard players add $Debug.AnimationTmp Temporary 1
+execute if items entity @s weapon.mainhand *[custom_data~{test:2i}] run function debug:animation/write with storage riol_api: Tmp.Debug
+execute if items entity @s weapon.mainhand *[custom_data~{test:2i}] if score $Debug.AnimationTmp Temporary matches 40.. run scoreboard players set $Debug.AnimationTmp Temporary 0

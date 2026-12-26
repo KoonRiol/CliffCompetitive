@@ -9,7 +9,7 @@
     execute if score $extraCharge Temporary matches 5.. run function riol.cc:core/custom_effect/add
     function riol.cc:core/damage/_
 
-    execute as @e[tag=riol.cc.attacker,limit=1,sort=nearest] run function #oh_my_dat:please
+    execute as @a[tag=riol.cc.attacker,limit=1,sort=nearest] run function #oh_my_dat:please
     function riol.assets:core/weapon/001.bow/skill/passive/hit
     tag @s add riol.cc.attacked
 

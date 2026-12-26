@@ -9,7 +9,7 @@
 execute if entity @s[tag=riol.cc.weapon.bow] run function riol.assets:core/ui/weapon/bow/_
 execute if entity @s[tag=riol.cc.weapon.spear] run function riol.assets:core/ui/weapon/spear/_
 
-function riol.assets:core/ui/custom_effects/_
+execute if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[0] run function riol.assets:core/ui/custom_effects/_
 
 title @s actionbar [\
 {storage:"riol_api:",nbt:"ui._",source:storage,interpret:true},\

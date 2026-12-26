@@ -35,6 +35,12 @@ tag @s remove riol.cc.weapon.spear
 tag @s remove riol.cc.weapon.sword
 tag @s remove riol.cc.weapon.blade
 tag @s remove riol.cc.weapon.gunblade
+effect clear @s invisibility
+tag @s remove riol.cc.002_WaterSpear.skill1.jump
+tag @s remove riol.cc.002_WaterSpear.skill1.jump_
+tag @s remove riol.cc.002_WaterSpear.skill1.jump_absorption
+attribute @s minecraft:movement_speed modifier remove riol.assets:anywhere_swim
+attribute @s minecraft:step_height modifier remove riol.assets:anywhere_swim
 attribute @s armor modifier remove riol_cc:armor
 attribute @s armor_toughness modifier remove riol_cc:armor_toughness
 
@@ -42,6 +48,7 @@ attribute @s armor_toughness modifier remove riol_cc:armor_toughness
    execute store result storage riol_api: Tmp.ID int 1 run scoreboard players get @s OhMyDatID
    execute as @e[tag=riol.cc.projectile] run function riol.cc:core/owner_check/check_projectile with storage riol_api: Tmp
    execute as @e[tag=riol.cc.summon_entity] run function riol.cc:core/owner_check/check_summon_entity with storage riol_api: Tmp
+   execute as @e[tag=riol.cc.check_entity] on passengers run kill @s
    kill @e[tag=riol.cc.check_entity]
    data remove storage riol_api: Tmp
 

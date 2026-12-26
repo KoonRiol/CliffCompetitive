@@ -10,7 +10,7 @@
 
     # 接触判定
     execute positioned ~-0.25 ~-0.25 ~-0.25 as @e[dx=0,type=!#riol.cc:non_living,tag=!riol.cc.owner,tag=!riol.cc.protect] \
-    positioned ~-0.5 ~-0.5 ~-0.5 if entity @s[dx=0] as @e[tag=riol.cc.owner] run \
+    positioned ~-0.5 ~-0.5 ~-0.5 if entity @s[dx=0] as @a[tag=riol.cc.owner] run \
     tag @s add riol.cc.return
     execute if entity @s[tag=riol.cc.return] positioned ^ ^ ^-0.1 run return run function riol.assets:core/weapon/001.bow/skill/1/left_click/loop/check
 

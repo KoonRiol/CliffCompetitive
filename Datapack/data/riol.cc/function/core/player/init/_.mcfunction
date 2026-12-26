@@ -13,3 +13,6 @@ tag @s add Player
 function #oh_my_dat:please
 
 # ストレージに自分の情報を保存。(&初期設定)
+function riol.cc:core/player_name/get
+data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].PlayerName set from storage riol_api: Tmp.PlayerName
+data remove storage riol_api: Tmp

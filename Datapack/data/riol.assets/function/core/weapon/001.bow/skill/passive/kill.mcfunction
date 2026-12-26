@@ -18,7 +18,7 @@
     data remove storage riol_api: CustomEffects
 
     # ダメージ軽減エフェクトを自分に追加
-    data modify storage riol_api: CustomEffects.Argument.value set value 50.0f
+    data modify storage riol_api: CustomEffects.Argument.value set value 30.0f
     data modify storage riol_api: CustomEffects.Argument.duration._ set value 300i
     data modify storage riol_api: CustomEffects.Argument.name set value "防護"
     data modify storage riol_api: CustomEffects.Argument.type set value "mul"

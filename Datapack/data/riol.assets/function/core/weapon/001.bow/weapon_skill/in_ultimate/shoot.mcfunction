@@ -33,8 +33,8 @@
     data modify storage riol_api: CustomEffects.Argument.stackable set value 0b
     # ストレージにアクセスしているうちにCDを設定。
     tag @s add inCooldown.weapon_skill
-    scoreboard players set @s WeaponSkillCD 40
-    data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.WeaponSkillData.CD set value 40
+    scoreboard players set @s WeaponSkillCD 50
+    data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.WeaponSkillData.CD set value 50
 
     # 再帰でデバフ判定と攻撃
     execute anchored eyes positioned ^ ^ ^ run function riol.assets:core/weapon/001.bow/weapon_skill/in_ultimate/loop
@@ -43,8 +43,8 @@
     data remove storage riol_api: DamageAPI
 
     # 天賦を発動
-    execute if entity @e[tag=riol.cc.target] run function #oh_my_dat:please
-    execute as @e[tag=riol.cc.target] run function riol.assets:core/weapon/001.bow/skill/passive/hit
+    execute if entity @e[type=!#riol.cc:non_living,tag=riol.cc.target] run function #oh_my_dat:please
+    execute as @e[type=!#riol.cc:non_living,tag=riol.cc.target] run function riol.assets:core/weapon/001.bow/skill/passive/hit
 
     # 音を鳴らす
     function riol.assets:core/visual/sound/bow/weapon_skill/shoot_ultimate
@@ -60,5 +60,5 @@
     tag @s remove inSkill.weapon_skill
     tag @s remove riol.cc.trigger.press_right_click
     tag @s[tag=riol.cc.attacker] remove riol.cc.attacker
-    tag @e[tag=riol.cc.attacked] remove riol.cc.attacked
-    tag @e[tag=riol.cc.target] remove riol.cc.target
+    tag @e[type=!#riol.cc:non_living,tag=riol.cc.attacked] remove riol.cc.attacked
+    tag @e[type=!#riol.cc:non_living,tag=riol.cc.target] remove riol.cc.target

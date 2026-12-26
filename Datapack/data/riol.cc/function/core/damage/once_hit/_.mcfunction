@@ -2,7 +2,9 @@
 #
 #
 #
-# @within function riol.cc:core/damage/_
+# @within 
+#   function riol.cc:core/damage/_
+#   function riol.assets:core/weapon/**
 
 ### 事前準備と実行
 

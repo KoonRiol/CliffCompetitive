@@ -26,6 +26,33 @@
             "chars": [
                 "\u1003"
             ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/custom_effects/weapon/spear/enhance_skill.png",
+            "ascent": 0,
+            "height": 12,
+            "chars": [
+                "\u1004"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/custom_effects/low_gravity.png",
+            "ascent": 0,
+            "height": 12,
+            "chars": [
+                "\u1005"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "riol.cc:font/ui/custom_effects/water_debuff.png",
+            "ascent": 0,
+            "height": 12,
+            "chars": [
+                "\u1006"
+            ]
         }
     ]
 }    

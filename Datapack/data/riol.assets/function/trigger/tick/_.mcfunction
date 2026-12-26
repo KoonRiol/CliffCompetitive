@@ -16,3 +16,4 @@ execute if entity @s[tag=riol.cc.001_Bow.skill1.proje.set] run function riol.ass
 execute if entity @s[tag=riol.cc.001_Bow.skill1.proje] run function riol.assets:core/weapon/001.bow/skill/1/right_click/tick/_
 execute if entity @s[tag=riol.cc.001_Bow.skill2.proje.set] run function riol.assets:core/visual/view/bow/skill2/proje_tick_tp
 execute if entity @s[tag=riol.cc.001_Bow.skill2.proje] run function riol.assets:core/visual/view/bow/skill2/proje_tick
+execute if entity @s[tag=riol.cc.002_WaterSpear.skill2.summon_entity] run function riol.assets:core/weapon/002.spear/skill/2/geyser/tick
