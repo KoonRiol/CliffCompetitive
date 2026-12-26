@@ -53,7 +53,8 @@
     scoreboard players operation @s WeaponSkillCD += $Tmp Temporary
     scoreboard players reset $Tmp Temporary
     execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.WeaponSkillData.CD int 1 run scoreboard players get @s WeaponSkillCD
-    item modify entity @s weapon.mainhand riol.assets:001.bow/is_cooldown
+    item modify entity @s weapon.mainhand riol.assets:is_cooldown
+    function riol.assets:core/weapon/001.bow/animation/weapon_skill/return/mainhand
 
     # 攻撃を実行
     execute anchored eyes positioned ^ ^ ^ run function riol.assets:core/weapon/001.bow/weapon_skill/shoot/loop
@@ -73,5 +74,5 @@
     tag @s remove inSkill.weapon_skill
     tag @s remove riol.cc.trigger.press_right_click
     tag @s[tag=riol.cc.attacker] remove riol.cc.attacker
-    tag @e[tag=riol.cc.attacked] remove riol.cc.attacked
-    tag @e[tag=riol.cc.target] remove riol.cc.target
+    tag @e[type=!#riol.cc:non_living,tag=riol.cc.attacked] remove riol.cc.attacked
+    tag @e[type=!#riol.cc:non_living,tag=riol.cc.target] remove riol.cc.target

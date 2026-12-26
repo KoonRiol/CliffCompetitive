@@ -29,10 +29,10 @@
 
     # 攻撃を実行！
     execute at @s run tag @e[type=!#riol.cc:non_living,distance=..2,tag=!riol.cc.attacker,tag=!riol.cc.owner,tag=!riol.cc.protect] add riol.cc.target
-    execute as @e[tag=riol.cc.target] at @s run function riol.cc:core/damage/_
-    execute as @e[tag=riol.cc.target,tag=isHurt] at @s run particle minecraft:gust ^ ^1 ^ 0.2 0.2 0.2 1 3 force
+    execute as @e[type=!#riol.cc:non_living,tag=riol.cc.target] at @s run function riol.cc:core/damage/_
+    execute as @e[type=!#riol.cc:non_living,tag=riol.cc.target,tag=isHurt] at @s run particle minecraft:gust ^ ^1 ^ 0.2 0.2 0.2 1 3 force
     data remove storage riol_api: DamageAPI
-    tag @e[tag=riol.cc.target] remove riol.cc.target
+    tag @e[type=!#riol.cc:non_living,tag=riol.cc.target] remove riol.cc.target
 
     # スコア加算
     scoreboard players add @s SkillTick 1

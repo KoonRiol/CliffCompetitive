@@ -4,7 +4,7 @@ PVPデータパックです(作成中)
 
 ## 動作確認済みバージョン / Verified minecraft versions
 
-26.3
+26.4.1
 
 ## 利用条件(riol.cc / riol.assets)
 

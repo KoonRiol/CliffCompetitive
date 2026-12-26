@@ -25,11 +25,11 @@
     execute at @s run function riol.assets:core/weapon/000.debug/stick/skill/tick/loop/return
 
     # 攻撃を実行！
-    execute as @e[tag=riol.cc.target] at @s run function riol.cc:core/damage/_
-    execute as @e[tag=riol.cc.target,tag=isHurt] at @s run particle minecraft:gust ^ ^1 ^ 0.2 0.2 0.2 1 3 force
+    execute as @e[type=!#riol.cc:non_living,tag=riol.cc.target] at @s run function riol.cc:core/damage/_
+    execute as @e[type=!#riol.cc:non_living,tag=riol.cc.target,tag=isHurt] at @s run particle minecraft:gust ^ ^1 ^ 0.2 0.2 0.2 1 3 force
     data remove storage riol_api: DamageAPI
 
     # リセット
     scoreboard players reset $riol.cc.return_block Temporary
-    tag @e[tag=riol.cc.target] remove riol.cc.target
+    tag @e[type=!#riol.cc:non_living,tag=riol.cc.target] remove riol.cc.target
     function #oh_my_dat:release

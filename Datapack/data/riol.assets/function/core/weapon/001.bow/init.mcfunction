@@ -33,7 +33,7 @@ tag @s remove inSkill.ultimate
 function #oh_my_dat:please
 # 必殺技ポイントを避難
 data modify storage riol_api: Calc.A set from storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.UltimateData.Point
-data modify storage riol_api: Calc.B set from storage riol_api: _Database.General.DeathUltimateLost.value
+data modify storage riol_api: Calc.B set from storage riol_api: _Database.WindBow.DeathUltimateLost.value
 # 自分の武器データを削除
 data remove storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData
 # 必殺技ポイントを戻す

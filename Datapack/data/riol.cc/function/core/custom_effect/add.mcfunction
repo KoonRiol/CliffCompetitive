@@ -42,6 +42,8 @@
 #       ・特殊カスタムエフェクトの処理はriol.assets内で記入する。
 #       ・また、継続時間などの処理も特殊な場合が多いため、riol.assets内ですべて処理を行う。
 #       
+#       "lowGravity(低重力, 汎用)"
+#       "waterDebuff(水属性状態異常，汎用)"
 #       "specialGauge(奥義ゲージ, sakuraSword用)"
 #       "fluctuation(揺らぎ，waterSpear用)"
 #       "whirlWind(旋風，windBow用)"

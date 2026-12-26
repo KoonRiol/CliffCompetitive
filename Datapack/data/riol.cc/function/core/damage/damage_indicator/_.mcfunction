@@ -25,6 +25,7 @@
 
     #ダメージの表示
     execute if data storage riol_api: DamageAPI.Argument{ElementType:"Wind"} run return run function riol.cc:core/damage/damage_indicator/type/wind with storage riol_api: DamageAPI.Output
+    execute if data storage riol_api: DamageAPI.Argument{ElementType:"Water"} run return run function riol.cc:core/damage/damage_indicator/type/water with storage riol_api: DamageAPI.Output
 
     #例外
     function riol.cc:core/damage/damage_indicator/type/other with storage riol_api: DamageAPI.Output

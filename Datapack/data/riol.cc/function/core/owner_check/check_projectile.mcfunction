@@ -8,3 +8,4 @@
 
     function #oh_my_dat:please
     $execute if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].ProjectileData{Owner:$(ID)} run return run tag @s add riol.cc.check_entity
+    return fail

@@ -7,13 +7,15 @@
 ### Reload時の処理
 
 # バージョンデータがあるかを見て初期Loadを行う。
-execute unless data storage riol_api: {version:"v1.0.0"} run function riol.cc:core/load/once/_
+execute unless data storage riol_api: {version:"v2.0.0"} run function riol.cc:core/load/once/_
 
 # データベース参照
 function riol.assets:core/weapon/_database
 
 # ゲームルールの変更
 gamerule max_command_sequence_length 1000000
+gamerule natural_health_regeneration false
+forceload add 1 1 -1 -1
 
 tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" すべてのデータベースの確認が終了しました。",color:"gold"}]
 

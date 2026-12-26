@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "riol.cc:item/002.water_spear/invisible/weapon"
+  },
+  "hand_animation_on_swap": false
+}

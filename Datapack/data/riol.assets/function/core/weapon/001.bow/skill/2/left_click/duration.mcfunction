@@ -13,7 +13,7 @@
     execute if score @s Skill2Duration matches ..0 run tag @s add inCooldown.skill2
     execute if score @s Skill2Duration matches ..0 run scoreboard players set @s Skill2CD 200
     execute if score @s Skill2Duration matches ..0 run data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.Skill2Data.CD set value 200
-    execute if score @s Skill2Duration matches ..0 run execute if predicate riol.assets:weapon/001.bow/player/mainhand/gravity run item modify entity @s weapon.mainhand riol.assets:001.bow/is_cooldown
+    execute if score @s Skill2Duration matches ..0 run execute if predicate riol.assets:weapon/001.bow/player/mainhand/gravity run item modify entity @s weapon.mainhand riol.assets:is_cooldown
     execute if score @s Skill2Duration matches ..0 run tag @s remove inSkill.skill2
     execute if score @s Skill2Duration matches ..0 run tag @s remove inSkill.skill2_left_click
     execute if score @s Skill2Duration matches ..0 run function riol.assets:core/weapon/001.bow/skill/2/left_click/teleport

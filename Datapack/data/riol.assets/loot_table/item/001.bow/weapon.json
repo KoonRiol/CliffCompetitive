@@ -12,7 +12,7 @@
               "minecraft:custom_data": {
                 "riol_cc": {
                   "item": {
-                    "_":"cc",
+                    "_": "cc",
                     "id": "001.Wind_bow",
                     "group": "Wind_bow",
                     "normal_attack": {
@@ -24,6 +24,12 @@
                     "offhand": true
                   }
                 }
+              },
+              "minecraft:item_model": "riol.cc:001.wind_bow/weapon/idle",
+              "minecraft:custom_model_data": {
+                "floats": [
+                  20
+                ]
               },
               "minecraft:enchantments": {
                 "riol.assets:left_click": 1

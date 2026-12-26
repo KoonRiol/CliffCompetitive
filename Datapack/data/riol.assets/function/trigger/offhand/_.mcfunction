@@ -10,6 +10,7 @@ function #oh_my_dat:please
 
 execute store result score $Ultimate_Point Temporary run data get storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.UltimateData.Point
 execute unless score $runUltimate Temporary matches 0 if entity @s[predicate=riol.assets:weapon/001.bow/player/offhand/wind_bow] if score $Ultimate_Point Temporary >= $WindBow.useUltimatePoint _Database if entity @s[tag=!inSkill.ultimate,tag=!inCooldown.ultimate] store result score $runUltimate Temporary run function riol.assets:core/weapon/001.bow/ultimate/_
+execute unless score $runUltimate Temporary matches 0 if entity @s[predicate=riol.assets:weapon/002.spear/player/offhand/water_spear] if score $Ultimate_Point Temporary >= $WaterSpear.useUltimatePoint _Database if entity @s[tag=!inSkill.ultimate,tag=!inCooldown.ultimate] store result score $runUltimate Temporary run function riol.assets:core/weapon/002.spear/ultimate/_
 scoreboard players reset $Ultimate_Point Temporary
 scoreboard players reset $runUltimate Temporary
 

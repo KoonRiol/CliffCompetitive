@@ -43,8 +43,8 @@
     data remove storage riol_api: DamageAPI
 
     # 天賦を発動
-    execute if entity @e[tag=riol.cc.target] run function #oh_my_dat:please
-    execute as @e[tag=riol.cc.target] run function riol.assets:core/weapon/001.bow/skill/passive/hit
+    execute if entity @e[type=!#riol.cc:non_living,tag=riol.cc.target] run function #oh_my_dat:please
+    execute as @e[type=!#riol.cc:non_living,tag=riol.cc.target] run function riol.assets:core/weapon/001.bow/skill/passive/hit
 
     # 音を鳴らす
     function riol.assets:core/visual/sound/bow/normal_attack/shoot
@@ -56,5 +56,5 @@
     
     # リセット
     tag @s[tag=riol.cc.attacker] remove riol.cc.attacker
-    tag @e[tag=riol.cc.attacked] remove riol.cc.attacked
-    tag @e[tag=riol.cc.target] remove riol.cc.target
+    tag @e[type=!#riol.cc:non_living,tag=riol.cc.attacked] remove riol.cc.attacked
+    tag @e[type=!#riol.cc:non_living,tag=riol.cc.target] remove riol.cc.target

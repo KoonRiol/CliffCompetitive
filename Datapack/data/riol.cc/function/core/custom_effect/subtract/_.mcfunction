@@ -17,8 +17,9 @@ data remove storage riol_api: CustomEffects.Slot
 execute if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{duration:{_:0},isOwner:1b}] run data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffectsCache.takenDamage.needAttacker.requirementReset set value 1b
 execute if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{duration:{_:0},isOwner:0b}] run data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffectsCache.takenDamage.noAttacker.requirementReset set value 1b
 execute if entity @s[type=!player] if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{duration:{_:0}}] if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache_mobTick{_:0} run function riol.cc:core/cache/tick
-# の前に無敵だった場合の耐性を削除
-execute if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{name:"invincible",duration:{_:0}}] run effect clear @s resistance
+# の前にいろいろリセット
+function riol.assets:core/custom_effect/zero_duration
+# そして削除
 data remove storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{duration:{_:0}}]
 
 # リセット

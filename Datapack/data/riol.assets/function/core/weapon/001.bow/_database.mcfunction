@@ -1,5 +1,10 @@
 ### 設定するよ。
 
+## 死亡時の必殺技チャージ残量
+tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WindBow 死亡時の必殺技チャージ残量を設定しています..."}]
+execute unless data storage riol_api: _Database.WindBow.DeathUltimateLost.value run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WindBow 死亡時の必殺技チャージ残量が未設定です。初期値(50%)に設定しました。"}]
+execute unless data storage riol_api: _Database.WindBow.DeathUltimateLost.value run data modify storage riol_api: _Database.WindBow.DeathUltimateLost.value set value 0.5f
+
 ## 基礎攻撃力
 #tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WindBow の初期攻撃力を確認しています..."}]
 execute unless data storage riol_api: _Database.WindBow._baseAttack run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WindBow の初期攻撃力が未設定です。初期値(30)に設定しました。"}]

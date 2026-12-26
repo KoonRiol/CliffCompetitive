@@ -10,6 +10,7 @@
 
 ### 実行者のエンティティを回復します
 function #oh_my_dat:please
+execute if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{id:"waterDebuff"}] run return fail
 data modify storage riol_api: Calc.A set from storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.NBT.Health
 data modify storage riol_api: Calc.B set from storage riol_api: HealAPI.Argument.Amount
 data modify storage riol_api: Calc.A set compute default float riol.cc:calc/add_ab

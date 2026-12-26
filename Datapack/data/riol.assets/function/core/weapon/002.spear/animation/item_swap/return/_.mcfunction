@@ -1,0 +1,2 @@
+execute if predicate riol.assets:weapon/002.spear/player/cursor/water_spear run item modify entity @s player.cursor {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute unless predicate riol.assets:weapon/002.spear/player/mainhand/water_spear if items entity @s hotbar.* *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run function riol.assets:core/weapon/002.spear/animation/item_swap/return/hotbar

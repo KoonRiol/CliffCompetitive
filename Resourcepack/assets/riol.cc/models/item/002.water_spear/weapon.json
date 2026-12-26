@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "riol.cc:item/002.water_spear/weapon"
+  }
+}

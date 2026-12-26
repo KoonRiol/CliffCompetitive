@@ -1,0 +1,10 @@
+execute if items entity @s player.cursor *[custom_data~{test:3i}] run item modify entity @s player.cursor {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.0 *[custom_data~{test:3i}] run item modify entity @s hotbar.0 {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.1 *[custom_data~{test:3i}] run item modify entity @s hotbar.1 {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.2 *[custom_data~{test:3i}] run item modify entity @s hotbar.2 {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.3 *[custom_data~{test:3i}] run item modify entity @s hotbar.3 {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.4 *[custom_data~{test:3i}] run item modify entity @s hotbar.4 {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.5 *[custom_data~{test:3i}] run item modify entity @s hotbar.5 {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.6 *[custom_data~{test:3i}] run item modify entity @s hotbar.6 {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.7 *[custom_data~{test:3i}] run item modify entity @s hotbar.7 {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.8 *[custom_data~{test:3i}] run item modify entity @s hotbar.7 {type:"minecraft:set_components",components:{custom_model_data:{floats:[1]},attack_animation:{type:"whack"}}}

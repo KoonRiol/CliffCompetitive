@@ -7,7 +7,7 @@
 #   function riol.assets:core/weapon/001.bow/weapon_skill/shoot/loop
 
     # デバフとダメージ(if functionで攻撃判定)
-    execute if function riol.assets:core/weapon/001.bow/weapon_skill/shoot/check as @e[tag=riol.cc.target,tag=!riol.cc.attacked] run function riol.assets:core/weapon/001.bow/weapon_skill/shoot/hit
+    execute if function riol.assets:core/weapon/001.bow/weapon_skill/shoot/check as @e[type=!#riol.cc:non_living,tag=riol.cc.target,tag=!riol.cc.attacked] run function riol.assets:core/weapon/001.bow/weapon_skill/shoot/hit
 
     execute if score $Distance Temporary matches 10.. run function riol.assets:core/visual/view/bow/weapon_skill/shoot/trajectory/_
     execute if score $Distance Temporary matches 10.. run scoreboard players set $Distance Temporary 0

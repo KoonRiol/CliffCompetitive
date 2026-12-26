@@ -4,7 +4,7 @@
 
 ## 動作確認済みバージョン / Verified minecraft versions
 
-26.3
+26.4.1
 
 ### できること
 
@@ -25,6 +25,9 @@ DamageAPI
 
 キャッシュ処理
 - Casheを使用することによってデータパックの負荷を軽減しています。
+
+その他諸々
+- その他もろもろです
 
 ## 利用条件(riol.cc / riol.assets)
 

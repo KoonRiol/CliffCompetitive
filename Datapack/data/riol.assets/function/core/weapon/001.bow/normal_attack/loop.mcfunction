@@ -7,7 +7,7 @@
 #   function riol.assets:core/weapon/001.bow/normal_attack/loop
 
     # 攻撃判定を追加+ダメージとデバフ
-    execute if function riol.assets:core/weapon/001.bow/normal_attack/check as @e[tag=riol.cc.target,tag=!riol.cc.attacked] run function riol.assets:core/weapon/001.bow/normal_attack/hit
+    execute if function riol.assets:core/weapon/001.bow/normal_attack/check as @e[type=!#riol.cc:non_living,tag=riol.cc.target,tag=!riol.cc.attacked] run function riol.assets:core/weapon/001.bow/normal_attack/hit
 
     execute if score $Distance Temporary matches 10.. run particle minecraft:crit ^ ^ ^ 0 0 0 0 1 force
     execute if score $Distance Temporary matches 10.. run scoreboard players set $Distance Temporary 0

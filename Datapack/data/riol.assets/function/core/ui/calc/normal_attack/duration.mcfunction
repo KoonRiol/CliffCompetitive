@@ -13,10 +13,9 @@ scoreboard players add $Tmp Temporary 2000
 execute store result storage riol_api: Tmp.ui.normal_attack int 1 run scoreboard players get $Tmp Temporary
 scoreboard players reset $Tmp
 
-execute if score @s NormalAttack_display matches ..25 run scoreboard players set @s NormalAttack_display 25
+execute unless score @s NormalAttack_display matches 25..122 run scoreboard players set @s NormalAttack_display 25
 scoreboard players add @s NormalAttack_display 1
 scoreboard players operation $Tmp Temporary = @s NormalAttack_display
-execute if score @s NormalAttack_display matches 123 run scoreboard players set @s NormalAttack_display 25
 scoreboard players add $Tmp Temporary 3975
 execute store result storage riol_api: Tmp.ui.normal_attack_style int 1 run scoreboard players get $Tmp Temporary
 scoreboard players reset $Tmp

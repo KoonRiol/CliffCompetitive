@@ -7,11 +7,10 @@
 ### Attributeキャッシュを取得します
 
 function #oh_my_dat:please
-#data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.NBT set from entity @s
-
-data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.NBT.Health set from entity @s Health
-data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.NBT.AbsorptionAmount set from entity @s AbsorptionAmount
-data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.NBT.equipment set from entity @s equipment
+data modify storage riol_api: Tmp.NBT set from entity @s
+data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.NBT.Health set from storage riol_api: Tmp.NBT.Health
+data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.NBT.AbsorptionAmount set from storage riol_api: Tmp.NBT.AbsorptionAmount
+data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.NBT.equipment set from storage riol_api: Tmp.NBT.equipment
 
 execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.armor float 0.001 run attribute @s armor get 1000
 execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.armor_toughness float 0.001 run attribute @s armor_toughness get 1000
@@ -32,7 +31,7 @@ execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.
 # execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.knockback_resistance float 0.0001 run attribute @s knockback_resistance get 10000
 # execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.luck float 0.001 run attribute @s luck get 1000
 execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.max_absorption float 0.001 run attribute @s max_absorption get 1000
-execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.max_health float 0.001 run attribute @s max_health get 1000
+execute if entity @s[tag=!riol.cc.heal] store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.max_health float 0.001 run attribute @s max_health get 1000
 # execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.mining_efficiency float 0.0001 run attribute @s mining_efficiency get 10000
 # execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.movement_speed float 0.0001 run attribute @s movement_speed get 10000
 # execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.oxygen_bonus float 0.001 run attribute @s oxygen_bonus get 1000
@@ -47,3 +46,11 @@ execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.
 # execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.water_movement_efficiency float 0.0001 run attribute @s water_movement_efficiency get 10000
 # execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.waypoint_receive_range float 0.001 run attribute @s waypoint_receive_range get 1000
 # execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].Cache.Attribute.waypoint_transmit_range float 0.001 run attribute @s waypoint_transmit_range get 1000
+
+# ついでにおなかまんぷく
+execute unless data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{id:"waterDebuff"}] run effect give @s minecraft:saturation infinite 2 true
+
+# ついでに名前
+execute unless data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].PlayerName run function riol.cc:core/player_name/get
+execute unless data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].PlayerName run data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].PlayerName set from storage riol_api: Tmp.PlayerName
+data remove storage riol_api: Tmp

@@ -14,7 +14,7 @@
 
     # 爆発
     execute store result storage riol_api: Tmp.Owner int 1 run scoreboard players get @s OhMyDatID
-    execute as @e[tag=riol.cc.001_Bow.skill1.proje.set] at @s run function riol.assets:core/weapon/001.bow/skill/1/left_click/check with storage riol_api: Tmp
+    execute as @e[type=marker,tag=riol.cc.001_Bow.skill1.proje.set] at @s run function riol.assets:core/weapon/001.bow/skill/1/left_click/check with storage riol_api: Tmp
     data remove storage riol_api: Tmp
 
     # CD
@@ -22,7 +22,7 @@
     tag @s add inCooldown.skill1
     scoreboard players set @s Skill1CD 30
     data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.Skill1Data.CD set value 30
-    item modify entity @s weapon.mainhand riol.assets:001.bow/is_cooldown
+    item modify entity @s weapon.mainhand riol.assets:is_cooldown
 
     # Durationをリセット
     data remove storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.Skill1Data.Duration

@@ -1,0 +1,15 @@
+#> riol.assets:core/weapon/002.spear/animation/weapon_skill/return/hotbar
+#
+# アニメーションの戻し
+#
+# @within function riol.assets:core/weapon/002.spear/animation/weapon_skill/return/_
+
+execute if items entity @s hotbar.0 *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run item modify entity @s hotbar.0 {type:"minecraft:set_components",components:{item_model:"riol.cc:002.water_spear/weapon/idle",custom_model_data:{floats:[11]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.1 *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run item modify entity @s hotbar.1 {type:"minecraft:set_components",components:{item_model:"riol.cc:002.water_spear/weapon/idle",custom_model_data:{floats:[11]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.2 *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run item modify entity @s hotbar.2 {type:"minecraft:set_components",components:{item_model:"riol.cc:002.water_spear/weapon/idle",custom_model_data:{floats:[11]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.3 *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run item modify entity @s hotbar.3 {type:"minecraft:set_components",components:{item_model:"riol.cc:002.water_spear/weapon/idle",custom_model_data:{floats:[11]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.4 *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run item modify entity @s hotbar.4 {type:"minecraft:set_components",components:{item_model:"riol.cc:002.water_spear/weapon/idle",custom_model_data:{floats:[11]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.5 *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run item modify entity @s hotbar.5 {type:"minecraft:set_components",components:{item_model:"riol.cc:002.water_spear/weapon/idle",custom_model_data:{floats:[11]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.6 *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run item modify entity @s hotbar.6 {type:"minecraft:set_components",components:{item_model:"riol.cc:002.water_spear/weapon/idle",custom_model_data:{floats:[11]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.7 *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run item modify entity @s hotbar.7 {type:"minecraft:set_components",components:{item_model:"riol.cc:002.water_spear/weapon/idle",custom_model_data:{floats:[11]},attack_animation:{type:"whack"}}}
+execute if items entity @s hotbar.8 *[minecraft:custom_data~{riol_cc:{item:{id:"002.Water_spear"}}}] run item modify entity @s hotbar.8 {type:"minecraft:set_components",components:{item_model:"riol.cc:002.water_spear/weapon/idle",custom_model_data:{floats:[11]},attack_animation:{type:"whack"}}}

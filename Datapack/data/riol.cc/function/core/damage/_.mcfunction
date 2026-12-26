@@ -65,8 +65,10 @@ execute unless data storage riol_api: DamageAPI.EntityDamageSource run data modi
 execute unless data storage riol_api: DamageAPI.Argument.DamageName run data modify storage riol_api: DamageAPI.Argument.DamageName set value "None"
 execute unless data storage riol_api: DamageAPI.Argument.MultiHitBlock run data modify storage riol_api: DamageAPI.Argument.MultiHitBlock set value 0b
 execute unless data storage riol_api: DamageAPI.Argument.ExactLocation run data modify storage riol_api: DamageAPI.Argument.ExactLocation set value 0b
+execute unless data storage riol_api: DamageAPI.Argument.HurtTag run data modify storage riol_api: DamageAPI.Argument.HurtTag set value 0b
 execute if data storage riol_api: DamageAPI.Argument{MultiHitBlock:1b} run function riol.cc:core/damage/once_hit/_
 execute if data storage riol_api: DamageAPI.Argument{MultiHitBlock:1b} if data storage riol_api: DamageAPI{DamageCancel:1b} run return run data remove storage riol_api: DamageAPI.DamageCancel
+execute if data storage riol_api: DamageAPI.Argument{HurtTag:1b} run tag @s add riol.cc.isHurtTag
 
 # モブキャッシュを保存
 execute if entity @s[type=!player,tag=!mobCache] run function riol.cc:core/cache/_
