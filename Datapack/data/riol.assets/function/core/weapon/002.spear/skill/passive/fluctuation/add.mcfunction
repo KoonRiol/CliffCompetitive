@@ -4,6 +4,7 @@
 #
 # @within 
 #   function riol.assets:core/weapon/002.spear/skill/passive/hit_skill
+#   function riol.assets:core/weapon/002.spear/skill/passive/in_ultimate/hit_skill
 #   function riol.assets:core/weapon/002.spear/skill/passive/add_fluctuation
 
 # 揺らぎを自分に付与

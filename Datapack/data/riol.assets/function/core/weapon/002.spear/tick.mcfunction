@@ -34,8 +34,8 @@ execute if entity @s[tag=inCooldown.skill1] if predicate riol.assets:weapon/002.
 execute if entity @s[tag=!inCooldown.skill2,tag=!inSkill.skill2] if predicate riol.assets:weapon/002.spear/player/mainhand/geyser unless predicate riol.assets:consumable run item modify entity @s weapon.mainhand riol.assets:002.spear/return/weapon
 execute if entity @s[tag=inCooldown.skill2] if predicate riol.assets:weapon/002.spear/player/mainhand/geyser if predicate riol.assets:consumable run item modify entity @s weapon.mainhand riol.assets:is_cooldown
 
-execute if entity @s[tag=inSkill.skill1] if predicate riol.assets:weapon/002.spear/player/mainhand/water_spear unless predicate riol.assets:weapon/view/invisible run function riol.assets:core/weapon/002.spear/skill/1/item/weapon/invisible
-execute if entity @s[tag=!inSkill.skill1] if predicate riol.assets:weapon/002.spear/player/mainhand/water_spear if predicate riol.assets:weapon/view/invisible run function riol.assets:core/weapon/002.spear/skill/1/item/weapon/return
+execute if entity @s[tag=inSkill.skill1] if predicate riol.assets:weapon/002.spear/player/mainhand/water_spear run function riol.assets:core/weapon/002.spear/skill/1/item/weapon/invisible
+execute if entity @s[tag=!inSkill.skill1] if predicate riol.assets:weapon/002.spear/player/mainhand/water_spear run function riol.assets:core/weapon/002.spear/skill/1/item/weapon/return
 execute if entity @s[tag=inSkill.skill1] if predicate riol.assets:weapon/002.spear/player/mainhand/anywhere_swim unless predicate riol.assets:weapon/view/invisible run function riol.assets:core/weapon/002.spear/skill/1/item/skill1/invisible
 execute if entity @s[tag=!inSkill.skill1] if predicate riol.assets:weapon/002.spear/player/mainhand/anywhere_swim if predicate riol.assets:weapon/view/invisible run function riol.assets:core/weapon/002.spear/skill/1/item/skill1/return
 execute if entity @s[tag=inSkill.skill1] if predicate riol.assets:weapon/002.spear/player/mainhand/geyser unless predicate riol.assets:weapon/view/invisible run function riol.assets:core/weapon/002.spear/skill/1/item/skill2/invisible

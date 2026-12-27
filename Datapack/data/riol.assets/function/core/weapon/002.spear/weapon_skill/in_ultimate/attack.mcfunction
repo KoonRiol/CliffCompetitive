@@ -71,7 +71,8 @@
 
     # 攻撃できていたらhitパッシブを発動
     execute if entity @e[tag=riol.cc.target] run function #oh_my_dat:please
-    execute as @e[tag=riol.cc.target] as @a[tag=riol.cc.attacker] run function riol.assets:core/weapon/002.spear/skill/passive/hit_skill
+    execute as @e[tag=riol.cc.target] as @a[tag=riol.cc.attacker,tag=!inSkill.ultimate] run function riol.assets:core/weapon/002.spear/skill/passive/hit_skill
+    execute as @e[tag=riol.cc.target] as @a[tag=riol.cc.attacker,tag=inSkill.ultimate] run function riol.assets:core/weapon/002.spear/skill/passive/in_ultimate/hit_skill
     execute as @e[tag=riol.cc.target] as @a[tag=riol.cc.attacker] run function riol.assets:core/weapon/002.spear/skill/passive/add_fluctuation
 
     # 音を鳴らす

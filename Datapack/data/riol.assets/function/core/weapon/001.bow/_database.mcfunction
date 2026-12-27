@@ -40,6 +40,9 @@ execute unless data storage riol_api: _Database.WindBow.skill1.impulse2 run data
 #tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WindBow のスキル2吸い寄せ力を確認しています..."}]
 execute unless data storage riol_api: _Database.WindBow.skill2.impulse run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WindBow のスキル2吸い寄せ力が未設定です。初期値(3)に設定しました。"}]
 execute unless data storage riol_api: _Database.WindBow.skill2.impulse run data modify storage riol_api: _Database.WindBow.skill2.impulse set value 3f
+#tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WindBow の必殺技時武器スキル発射可能回数を確認しています..."}]
+execute unless score $WindBow.ultimate.ammo _Database matches 1.. run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WindBow の必殺技時武器スキル発射可能回数が未設定です。初期値(10)に設定しました。"}]
+execute unless score $WindBow.ultimate.ammo _Database matches 1.. run scoreboard players set $WindBow.ultimate.ammo _Database 10
 
 ## 特殊
 #tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WindBow の武器スキル追加チャージ回数上限を確認しています..."}]

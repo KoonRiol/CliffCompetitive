@@ -54,7 +54,6 @@
     scoreboard players reset $Tmp Temporary
     execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.WeaponSkillData.CD int 1 run scoreboard players get @s WeaponSkillCD
     item modify entity @s weapon.mainhand riol.assets:is_cooldown
-    function riol.assets:core/weapon/001.bow/animation/weapon_skill/return/mainhand
 
     # 攻撃を実行
     execute anchored eyes positioned ^ ^ ^ run function riol.assets:core/weapon/001.bow/weapon_skill/shoot/loop
@@ -68,6 +67,7 @@
     data remove storage riol_api: WindBow_ExDamage
     data remove storage riol_api: DamageAPI
     data remove storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.WeaponSkillData.Duration
+    function riol.assets:core/weapon/001.bow/animation/weapon_skill/return/mainhand
     scoreboard players reset @s SkillTick
     scoreboard players reset @s WeaponSkillDuration
     scoreboard players reset $extraCharge Temporary

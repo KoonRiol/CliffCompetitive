@@ -51,7 +51,8 @@
 
     # 攻撃できていたらhitパッシブを発動
     execute if entity @e[type=!#riol.cc:non_living,tag=riol.cc.target] run function #oh_my_dat:please
-    execute if entity @e[type=!#riol.cc:non_living,tag=riol.cc.target] run function riol.assets:core/weapon/002.spear/skill/passive/hit_skill
+    execute if entity @s[tag=!inSkill.ultimate] if entity @e[type=!#riol.cc:non_living,tag=riol.cc.target] run function riol.assets:core/weapon/002.spear/skill/passive/hit_skill
+    execute if entity @s[tag=inSkill.ultimate] if entity @e[type=!#riol.cc:non_living,tag=riol.cc.target] run function riol.assets:core/weapon/002.spear/skill/passive/in_ultimate/hit_skill
 
     execute as @e[type=!#riol.cc:non_living,tag=riol.cc.target] at @s run function riol.cc:core/damage/_
     data remove storage riol_api: DamageAPI

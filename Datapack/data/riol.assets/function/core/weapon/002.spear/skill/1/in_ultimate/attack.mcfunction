@@ -29,7 +29,8 @@
 
     # 攻撃できていたらhitパッシブを発動
     execute if entity @e[tag=riol.cc.target] run function #oh_my_dat:please
-    execute if entity @e[tag=riol.cc.target] run function riol.assets:core/weapon/002.spear/skill/passive/add_ultmate_point
+    execute if entity @e[tag=riol.cc.target] if entity @s[tag=!inSkill.ultimate] run function riol.assets:core/weapon/002.spear/skill/passive/add_ultmate_point
+    execute if entity @e[tag=riol.cc.target] if entity @s[tag=inSkill.ultimate] run function riol.assets:core/weapon/002.spear/skill/passive/in_ultimate/add_ultmate_point
 
     execute as @e[tag=riol.cc.target] at @s run function riol.cc:core/damage/_
     data remove storage riol_api: DamageAPI

@@ -9,7 +9,7 @@
     # 必殺を使用
     tag @s add inSkill.ultimate
     scoreboard players set @s UltimateDuration 0
-    data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.UltimateData.Duration set value 1
+    execute store result storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.UltimateData.Duration int 1 run scoreboard players get $WindBow.ultimate.ammo _Database
     data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.UltimateData.Point set value 0
 
     # 旋風を自分に付与

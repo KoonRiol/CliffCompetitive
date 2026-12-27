@@ -190,6 +190,28 @@
                 ],
                 [
                   {
+                    "text": "  武器スキルを使用すると、チャージが1減少するが、",
+                    "color": "gold",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  命中した場合は減少しない。",
+                    "color": "gold",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
                     "keybind": "key.swapOffhand",
                     "color": "gray",
                     "bold": false,
@@ -204,21 +226,35 @@
                 ],
                 [
                   {
-                    "text": "  武器を強化し、",
+                    "text": "  チャージを一定数獲得する。このチャージが0になると必殺技の効果が終了する。",
                     "color": "gray",
                     "bold": false,
                     "italic": false,
                     "underlined": false,
                     "strikethrough": false,
                     "obfuscated": false
-                  },
+                  }
+                ],
+                [
                   {
-                    "text": "追加で与えたダメージ分のダメージ",
-                    "color": "green"
-                  },
+                    "text": "  効果中、武器を強化し、旋風を獲得する",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
                   {
-                    "text": "を与える。",
-                    "color": "gray"
+                    "text": "  旋風：攻撃が命中したとき、追加で与えたダメージの100%分の旋風ダメージを与える。",
+                    "color": "green",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
                   }
                 ],
                 [

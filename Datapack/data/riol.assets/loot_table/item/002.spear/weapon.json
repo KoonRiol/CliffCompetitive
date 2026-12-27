@@ -45,6 +45,11 @@
                 "animation": "spear"
               },
               "item_model": "riol.cc:002.water_spear/weapon/idle",
+              "minecraft:custom_model_data": {
+                "floats": [
+                  0
+                ]
+              },
               "minecraft:lore": [
                 [
                   {

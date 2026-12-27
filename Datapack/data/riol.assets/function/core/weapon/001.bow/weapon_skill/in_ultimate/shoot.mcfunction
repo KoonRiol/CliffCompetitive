@@ -52,6 +52,9 @@
     # 見た目も
     function riol.assets:core/visual/view/bow/weapon_skill/shoot/5
 
+    # 必殺技のカウントを減算
+    execute unless entity @e[tag=riol.cc.target] run function riol.assets:core/weapon/001.bow/ultimate/subtract
+
     
     # リセット
     data remove storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].WeaponData.WeaponSkillData.Duration

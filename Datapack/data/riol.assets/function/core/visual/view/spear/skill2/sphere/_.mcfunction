@@ -1,0 +1,10 @@
+execute if score @s SkillTick matches 1 run function riol.assets:core/visual/view/spear/skill2/sphere/01
+execute if score @s SkillTick matches 2 run function riol.assets:core/visual/view/spear/skill2/sphere/02
+execute if score @s SkillTick matches 3 run function riol.assets:core/visual/view/spear/skill2/sphere/03
+execute if score @s SkillTick matches 4 run function riol.assets:core/visual/view/spear/skill2/sphere/04
+execute if score @s SkillTick matches 5 run function riol.assets:core/visual/view/spear/skill2/sphere/05
+execute if score @s SkillTick matches 6 run function riol.assets:core/visual/view/spear/skill2/sphere/06
+execute if score @s SkillTick matches 7 run function riol.assets:core/visual/view/spear/skill2/sphere/07
+execute if score @s SkillTick matches 8 run function riol.assets:core/visual/view/spear/skill2/sphere/08
+execute if score @s SkillTick matches 9 run function riol.assets:core/visual/view/spear/skill2/sphere/09
+execute if score @s SkillTick matches 10 run function riol.assets:core/visual/view/spear/skill2/sphere/10

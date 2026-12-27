@@ -20,8 +20,8 @@ execute unless score $WaterSpear.useUltimatePoint _Database matches 1.. run scor
 execute unless data storage riol_api: _Database.WaterSpear.normalAttack.damage run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear の通常攻撃基礎倍率が未設定です。初期値(40%)に設定しました。"}]
 execute unless data storage riol_api: _Database.WaterSpear.normalAttack.damage run data modify storage riol_api: _Database.WaterSpear.normalAttack.damage set value 0.40f
 #tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear の通常攻撃リーチを確認しています..."}]
-execute unless score $WaterSpear.normalAttack.range _Database matches 1.. run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear の通常攻撃リーチが未設定です。初期値(25 0.2単位)に設定しました。"}]
-execute unless score $WaterSpear.normalAttack.range _Database matches 1.. run scoreboard players set $WaterSpear.normalAttack.range _Database 25
+execute unless score $WaterSpear.normalAttack.range _Database matches 1.. run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear の通常攻撃リーチが未設定です。初期値(30 0.2単位)に設定しました。"}]
+execute unless score $WaterSpear.normalAttack.range _Database matches 1.. run scoreboard players set $WaterSpear.normalAttack.range _Database 30
 #tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear の武器スキル基礎倍率を確認しています..."}]
 execute unless data storage riol_api: _Database.WaterSpear.weaponSkill.damage run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear の武器スキル基礎倍率が未設定です。初期値(40%)に設定しました。"}]
 execute unless data storage riol_api: _Database.WaterSpear.weaponSkill.damage run data modify storage riol_api: _Database.WaterSpear.weaponSkill.damage set value 0.40f
@@ -47,8 +47,8 @@ execute unless data storage riol_api: _Database.WaterSpear.skill1.buff_defense r
 execute unless data storage riol_api: _Database.WaterSpear.skill2.damage run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear のスキル2基礎倍率が未設定です。初期値(30%)に設定しました。"}]
 execute unless data storage riol_api: _Database.WaterSpear.skill2.damage run data modify storage riol_api: _Database.WaterSpear.skill2.damage set value 0.3f
 #tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear のスキル2回復変換効率を確認しています..."}]
-execute unless data storage riol_api: _Database.WaterSpear.skill2.heal_strength run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear のスキル2回復変換効率が未設定です。初期値(10%)に設定しました。"}]
-execute unless data storage riol_api: _Database.WaterSpear.skill2.heal_strength run data modify storage riol_api: _Database.WaterSpear.skill2.heal_strength set value 0.1f
+execute unless data storage riol_api: _Database.WaterSpear.skill2.heal_strength run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear のスキル2回復変換効率が未設定です。初期値(5%)に設定しました。"}]
+execute unless data storage riol_api: _Database.WaterSpear.skill2.heal_strength run data modify storage riol_api: _Database.WaterSpear.skill2.heal_strength set value 0.06f
 #tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear のスキル2必殺技中倍率を確認しています..."}]
 execute unless data storage riol_api: _Database.WaterSpear.skill2.ultimate.damage run tellraw @a ["",{text:"[INFO]>>",color:"#608aff"},{text:" DATABASE: WaterSpear のスキル2必殺技中倍率が未設定です。初期値(60%)に設定しました。"}]
 execute unless data storage riol_api: _Database.WaterSpear.skill2.ultimate.damage run data modify storage riol_api: _Database.WaterSpear.skill2.ultimate.damage set value 0.6f
