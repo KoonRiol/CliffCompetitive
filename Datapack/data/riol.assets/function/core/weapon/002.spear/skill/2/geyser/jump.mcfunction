@@ -15,4 +15,5 @@
     data remove storage pl_impulse: in.velocity
 
     function #oh_my_dat:please
+    execute if entity @s[tag=!riol.cc.002_WaterSpear.skill1.jump_absorption] if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{id:"fluctuation"}] run tag @s add riol.cc.002_WaterSpear.skill2.jump
     execute if entity @s[tag=!riol.cc.002_WaterSpear.skill1.jump_absorption] if data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{id:"fluctuation"}] at @s run function riol.assets:core/weapon/002.spear/skill/1/in_ultimate/jump

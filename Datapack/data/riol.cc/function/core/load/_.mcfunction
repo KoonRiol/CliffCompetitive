@@ -7,7 +7,7 @@
 ### Reload時の処理
 
 # バージョンデータがあるかを見て初期Loadを行う。
-execute unless data storage riol_api: {version:"v2.0.0"} run function riol.cc:core/load/once/_
+execute unless data storage riol_api: {version:"v2.0.0 Release"} run function riol.cc:core/load/once/_
 
 # データベース参照
 function riol.assets:core/weapon/_database

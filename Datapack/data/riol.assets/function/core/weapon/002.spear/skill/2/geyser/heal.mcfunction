@@ -10,7 +10,8 @@
 
     # 体力を回復
     data modify storage riol_api: Calc.A set from storage riol_api: DamageAPI.Argument.Damage
-    data modify storage riol_api: Calc.B set from storage riol_api: _Database.WaterSpear.skill2.heal_strength
+    execute if entity @s[tag=!inSkill.ultimate] run data modify storage riol_api: Calc.B set from storage riol_api: _Database.WaterSpear.skill2.heal_strength
+    execute if entity @s[tag=inSkill.ultimate] run data modify storage riol_api: Calc.B set from storage riol_api: _Database.WaterSpear.skill2.ultimate.heal_strength
     data modify storage riol_api: HealAPI.Argument.Amount set compute default float riol.cc:calc/mul_ab
     data remove storage riol_api: Calc
     function riol.cc:core/player/health/heal/_

@@ -74,8 +74,60 @@
                 ],
                 [
                   {
-                    "text": "  攻撃時、範囲内の設置者を与えるダメージの一定の割合で回復する。",
+                    "text": "  攻撃時、範囲内の設置者を与えるダメージの一定の割合で",
                     "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "回復",
+                    "color": "green"
+                  },
+                  {
+                    "text": "する。",
+                    "color": "gray"
+                  }
+                ],
+                [
+                  {
+                    "text": "  必殺中は回復倍率が減少する。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  潜水状態で間欠泉に触れると、着地するまで突撃状態になる。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  この突撃は揺らぎが1層以上ある場合にのみ発動する。",
+                    "color": "red",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
+                    "text": "  この突撃が命中した場合、揺らぎを1層消費し、この突撃で揺らぎを獲得することはできない。",
+                    "color": "red",
                     "bold": false,
                     "italic": false,
                     "underlined": false,

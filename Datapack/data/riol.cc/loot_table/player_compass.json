@@ -1,0 +1,69 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:compass",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:custom_data": {
+                "riol_cc": {
+                  "item": {
+                    "_": "cc",
+                    "id": "PlayerCompass"
+                  }
+                }
+              },
+              "minecraft:lodestone_tracker": {
+                "target": {
+                  "dimension": "minecraft:overworld",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "tracked": false
+              },
+              "item_model": "riol.cc:player_compass",
+              "!enchantment_glint_override": {},
+              "minecraft:lore": [
+                [
+                  {
+                    "text": "一番近くのプレイヤーを指し示す。",
+                    "color": "gray",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ]
+              ],
+              "minecraft:custom_name": {
+                "text": "プレイヤーコンパス",
+                "color": "#9136a3",
+                "shadow_color": 14905970,
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              "minecraft:attack_range": {
+                "min_reach": 64,
+                "max_reach": 64,
+                "min_creative_reach": 64,
+                "max_creative_reach": 64,
+                "hitbox_margin": 0.0
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -31,6 +31,9 @@
     execute if entity @e[tag=riol.cc.target] run function #oh_my_dat:please
     execute if entity @e[tag=riol.cc.target] if entity @s[tag=!inSkill.ultimate] run function riol.assets:core/weapon/002.spear/skill/passive/add_ultmate_point
     execute if entity @e[tag=riol.cc.target] if entity @s[tag=inSkill.ultimate] run function riol.assets:core/weapon/002.spear/skill/passive/in_ultimate/add_ultmate_point
+    execute if entity @e[tag=riol.cc.target] if entity @s[tag=riol.cc.002_WaterSpear.skill2.jump] run data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{id:"fluctuation"}].value set compute default integer {type:"minecraft:max",inputs:[{type:"minecraft:constant",value:0},{type:"minecraft:sub",left:{type:"minecraft:storage",storage:"oh_my_dat:",path:"_[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{id:\"fluctuation\"}].value"},right:{type:"minecraft:constant",value:1}}]}
+    execute if entity @e[tag=riol.cc.target] if entity @s[tag=riol.cc.002_WaterSpear.skill2.jump] run data remove storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomEffects[{id:"fluctuation",value:0i}]
+    execute if entity @e[tag=riol.cc.target] if entity @s[tag=riol.cc.002_WaterSpear.skill2.jump] run tag @s remove riol.cc.002_WaterSpear.skill2.jump
 
     execute as @e[tag=riol.cc.target] at @s run function riol.cc:core/damage/_
     data remove storage riol_api: DamageAPI

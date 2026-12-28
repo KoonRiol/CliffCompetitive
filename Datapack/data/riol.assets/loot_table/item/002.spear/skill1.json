@@ -115,6 +115,17 @@
                 ],
                 [
                   {
+                    "text": "  この突撃は揺らぎが1層以上ある場合にのみ発動する。",
+                    "color": "red",
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  }
+                ],
+                [
+                  {
                     "text": "  揺らぎを1層消費し、この強化スキルで揺らぎを獲得することはできない。",
                     "color": "red",
                     "bold": false,
@@ -140,7 +151,7 @@
                 ],
                 [
                   {
-                    "text": "  揺らぎを3層消費する。",
+                    "text": "  この突撃を発動すると、揺らぎを3層消費する。",
                     "color": "red",
                     "bold": false,
                     "italic": false,

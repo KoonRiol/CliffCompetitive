@@ -54,3 +54,7 @@ execute unless data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].CustomE
 execute unless data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].PlayerName run function riol.cc:core/player_name/get
 execute unless data storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].PlayerName run data modify storage oh_my_dat: _[-4][-4][-4][-4][-4][-4][-4][-4].PlayerName set from storage riol_api: Tmp.PlayerName
 data remove storage riol_api: Tmp
+
+# ついでにコンパスがあるか確認して、コンパスの座標を設定
+execute unless predicate riol.cc:item/compass unless predicate riol.cc:item/cursor/compass unless predicate riol.cc:item/offhand/compass run loot give @s loot riol.cc:player_compass
+execute at @s run function riol.cc:core/player/compass/_

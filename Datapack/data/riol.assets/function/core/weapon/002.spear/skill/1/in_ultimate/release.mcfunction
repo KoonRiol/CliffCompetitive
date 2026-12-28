@@ -10,6 +10,7 @@
 
     tag @s remove riol.cc.002_WaterSpear.skill1.jump_absorption
     tag @s remove riol.cc.002_WaterSpear.skill1.jump
+    tag @s remove riol.cc.002_WaterSpear.skill2.jump
     data modify storage riol_api: AbsorptionAPI.Argument.Amount set value -5f
     function riol.cc:core/player/absorption/_
     data remove storage riol_api: AbsorptionAPI

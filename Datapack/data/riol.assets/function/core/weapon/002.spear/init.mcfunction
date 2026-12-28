@@ -28,6 +28,7 @@ tag @s remove inSkill.skill2
 tag @s remove inSkill.weapon_skill
 tag @s remove inSkill.ultimate
 effect clear @s invisibility
+tag @s remove riol.cc.002_WaterSpear.skill2.jump
 tag @s remove riol.cc.002_WaterSpear.skill1.jump
 tag @s remove riol.cc.002_WaterSpear.skill1.jump_
 tag @s remove riol.cc.002_WaterSpear.skill1.jump_absorption

@@ -27,4 +27,4 @@
 
     # タグけし
     tag @s remove riol.cc.attacker
-    tag @s remove riol.cc.owner
+    tag @a[tag=riol.cc.owner] remove riol.cc.owner

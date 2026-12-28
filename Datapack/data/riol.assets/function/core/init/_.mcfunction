@@ -36,6 +36,7 @@ tag @s remove riol.cc.weapon.sword
 tag @s remove riol.cc.weapon.blade
 tag @s remove riol.cc.weapon.gunblade
 effect clear @s invisibility
+tag @s remove riol.cc.002_WaterSpear.skill2.jump
 tag @s remove riol.cc.002_WaterSpear.skill1.jump
 tag @s remove riol.cc.002_WaterSpear.skill1.jump_
 tag @s remove riol.cc.002_WaterSpear.skill1.jump_absorption

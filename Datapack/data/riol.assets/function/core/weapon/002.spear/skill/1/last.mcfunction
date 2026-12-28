@@ -4,8 +4,9 @@
 # @within
 #   function riol.assets:trigger/right_click/_
 
-### スキル1の強制解除
+### スキル1の解除
     
+    tag @s remove riol.cc.002_WaterSpear.skill2.jump
     tag @s remove riol.cc.002_WaterSpear.skill1.jump
 
     data modify storage riol_api: AbsorptionAPI.Argument.Amount set value -5f

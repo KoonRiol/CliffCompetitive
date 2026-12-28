@@ -16,6 +16,7 @@
     execute store result storage riol_api: Tmp.Owner int 1 run scoreboard players get @s OhMyDatID
     execute as @e[type=marker,tag=riol.cc.001_Bow.skill1.proje.set] at @s run function riol.assets:core/weapon/001.bow/skill/1/left_click/check with storage riol_api: Tmp
     data remove storage riol_api: Tmp
+    tag @s remove riol.cc.owner
 
     # CD
     function #oh_my_dat:please

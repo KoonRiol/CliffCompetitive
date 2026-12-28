@@ -7,13 +7,14 @@
 ### 初期起動の処理。
 
 # バージョンを記録
-data merge storage riol_api: {version:"v2.0.0"}
+data merge storage riol_api: {version:"v2.0.0 Release"}
 
 # デバッグ用設定を記録
 data modify storage riol_api: _Debug.Tick set value 1b
 
 # ゲームルール設定
 gamerule natural_health_regeneration true
+gamerule fall_damage false
 
 # スコアボードを作成
 scoreboard objectives add Temporary dummy "一時スコア"
@@ -72,3 +73,7 @@ scoreboard players set $2000 Temporary 2000
 scoreboard players set $10000 Temporary 10000
 scoreboard players set $20000 Temporary 20000
 scoreboard players set $2^19 Temporary 524288
+
+# データベースをリセット
+data remove storage riol_api: _Database
+scoreboard players reset * _Database

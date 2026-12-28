@@ -190,18 +190,7 @@
                 ],
                 [
                   {
-                    "text": "  武器スキルを使用すると、チャージが1減少するが、",
-                    "color": "gold",
-                    "bold": false,
-                    "italic": false,
-                    "underlined": false,
-                    "strikethrough": false,
-                    "obfuscated": false
-                  }
-                ],
-                [
-                  {
-                    "text": "  命中した場合は減少しない。",
+                    "text": "  武器スキルを使用すると、チャージが1減少するが、命中した場合は減少しない。",
                     "color": "gold",
                     "bold": false,
                     "italic": false,

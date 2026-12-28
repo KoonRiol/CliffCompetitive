@@ -11,6 +11,7 @@
     execute if entity @s[tag=riol.cc.002_WaterSpear.skill1.jump_absorption] run function riol.cc:core/player/absorption/_
     data remove storage riol_api: AbsorptionAPI
     
+    tag @s remove riol.cc.002_WaterSpear.skill2.jump
     tag @s remove riol.cc.002_WaterSpear.skill1.jump
     tag @s remove riol.cc.002_WaterSpear.skill1.jump_absorption
 
